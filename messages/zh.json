@@ -441,6 +441,16 @@
     "cta": "立即免费使用",
     "guide": "打开工具 →"
   },
+  "toolPages": {
+    "nav": {
+      "compressJpg": "压缩 JPG",
+      "compressPng": "压缩 PNG",
+      "convertToWebp": "转换为 WebP",
+      "convertToAvif": "转换为 AVIF",
+      "resizeImage": "调整图片尺寸",
+      "batchCompress": "批量压缩"
+    }
+  },
   "toolsIndex": {
     "metaTitle": "图片工具 — 免费在线图片处理 | Image Shuttle",
     "metaDescription": "Image Shuttle 的全部免费图片工具:压缩 JPG/PNG、转 WebP/AVIF、调整尺寸、批量压缩、SVG 转 PNG——全部在你的浏览器本地完成。",

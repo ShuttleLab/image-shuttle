@@ -27,6 +27,15 @@ const SIBLING_SITES: { name: string; host: string; featured?: boolean }[] = [
   { name: "NetPulse", host: "netpulse.shuttlelab.org" },
 ];
 
+const TOOL_PAGES: { href: string; key: string }[] = [
+  { href: "/tools/compress-jpg", key: "compressJpg" },
+  { href: "/tools/compress-png", key: "compressPng" },
+  { href: "/tools/convert-to-webp", key: "convertToWebp" },
+  { href: "/tools/convert-to-avif", key: "convertToAvif" },
+  { href: "/tools/resize-image", key: "resizeImage" },
+  { href: "/tools/batch-compress", key: "batchCompress" },
+];
+
 export default function Footer() {
   const t = useTranslations();
 
@@ -50,6 +59,19 @@ export default function Footer() {
             <a href="mailto:support@shuttlelab.org" className="hover:text-foreground transition-colors">
               {t("common.contact")}
             </a>
+          </div>
+          <div className="flex flex-col items-center gap-1.5 pt-1">
+            <span className="text-xs uppercase tracking-wider text-muted-foreground">{t("common.tools")}</span>
+            <nav className="flex items-center gap-x-2 gap-y-1 flex-wrap justify-center max-w-3xl">
+              {TOOL_PAGES.map((p, idx, arr) => (
+                <span key={p.href} className="flex items-center gap-x-2">
+                  <Link href={p.href} className="hover:text-foreground transition-colors">
+                    {t(`toolPages.nav.${p.key}`)}
+                  </Link>
+                  {idx < arr.length - 1 && <span className="text-muted-foreground/30">·</span>}
+                </span>
+              ))}
+            </nav>
           </div>
           <div className="flex flex-col items-center gap-1.5 pt-1">
             <span className="text-xs uppercase tracking-wider text-muted-foreground">{t("common.alsoFrom")}</span>

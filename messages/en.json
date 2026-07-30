@@ -441,6 +441,16 @@
     "cta": "Try it now — free",
     "guide": "Open the tool →"
   },
+  "toolPages": {
+    "nav": {
+      "compressJpg": "Compress JPG",
+      "compressPng": "Compress PNG",
+      "convertToWebp": "Convert to WebP",
+      "convertToAvif": "Convert to AVIF",
+      "resizeImage": "Resize Image",
+      "batchCompress": "Batch Compress"
+    }
+  },
   "toolsIndex": {
     "metaTitle": "Image Tools — Free Online Image Utilities | Image Shuttle",
     "metaDescription": "All of Image Shuttle’s free image tools — compress JPG/PNG, convert to WebP/AVIF, resize, batch-compress and SVG to PNG — all in your browser.",
