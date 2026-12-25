@@ -1,5 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
+import { canonicalUrl, hreflangAlternates } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -12,17 +13,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "privacyPage" });
+  const path = "/privacy";
 
   return {
     title: t("title"),
     description: "Privacy Policy for Image Shuttle",
     alternates: {
-      canonical: locale === "en" ? "/privacy" : `/${locale}/privacy`,
-      languages: {
-        en: "/privacy",
-        zh: "/zh/privacy",
-        "x-default": "/privacy",
-      },
+      canonical: canonicalUrl(locale, path),
+      languages: hreflangAlternates(path),
     },
   };
 }

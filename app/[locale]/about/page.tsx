@@ -4,6 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { AboutFaq } from "@/components/AboutFaq";
 import { aboutFaqData } from "@/components/AboutFaqData";
 import type { Metadata } from "next";
+import { canonicalUrl, hreflangAlternates } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -16,17 +17,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "about" });
+  const path = "/about";
 
   return {
     title: t("heroTitle"),
     description: t("heroSubtitle"),
     alternates: {
-      canonical: locale === "en" ? "/about" : `/${locale}/about`,
-      languages: {
-        en: "/about",
-        zh: "/zh/about",
-        "x-default": "/about",
-      },
+      canonical: canonicalUrl(locale, path),
+      languages: hreflangAlternates(path),
     },
   };
 }

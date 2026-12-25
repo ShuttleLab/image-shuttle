@@ -2,10 +2,9 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { EditorShell } from "@/components/editor/editor-shell";
+import { canonicalUrl, hreflangAlternates } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }> };
-
-const BASE = "https://image.shuttlelab.org";
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
@@ -15,8 +14,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: t("metaTitle"),
     description: t("metaDesc"),
     alternates: {
-      canonical: locale === "en" ? `${BASE}${path}` : `${BASE}/${locale}${path}`,
-      languages: { en: `${BASE}${path}`, zh: `${BASE}/zh${path}`, "x-default": `${BASE}${path}` },
+      canonical: canonicalUrl(locale, path),
+      languages: hreflangAlternates(path),
     },
   };
 }

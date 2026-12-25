@@ -1,5 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
+import { canonicalUrl, hreflangAlternates } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -12,17 +13,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "termsPage" });
+  const path = "/terms";
 
   return {
     title: t("title"),
     description: "Terms of Service for Image Shuttle",
     alternates: {
-      canonical: locale === "en" ? "/terms" : `/${locale}/terms`,
-      languages: {
-        en: "/terms",
-        zh: "/zh/terms",
-        "x-default": "/terms",
-      },
+      canonical: canonicalUrl(locale, path),
+      languages: hreflangAlternates(path),
     },
   };
 }
