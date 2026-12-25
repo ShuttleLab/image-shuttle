@@ -6,10 +6,13 @@ export const dynamic = "force-static";
 const baseUrl = "https://image.shuttlelab.org";
 
 // URL for a path in a given locale (en stays at the root, others are prefixed).
+// The site is exported with `trailingSlash: true`, so every served URL ends
+// with "/". Keep canonical sitemap/hreflang URLs in the same form to avoid a
+// 307 redirect on every entry.
 function localizedUrl(locale: string, path: string): string {
-  return locale === defaultLocale
-    ? `${baseUrl}${path}`
-    : `${baseUrl}/${locale}${path}`;
+  const cleanPath = path.replace(/\/+$/, "");
+  const prefix = locale === defaultLocale ? "" : `/${locale}`;
+  return `${baseUrl}${prefix}${cleanPath}/`;
 }
 
 // Full hreflang alternates for a path across every live locale + x-default.
@@ -18,7 +21,7 @@ function alternatesFor(path: string) {
   for (const locale of locales) {
     languages[locale] = localizedUrl(locale, path);
   }
-  languages["x-default"] = `${baseUrl}${path}`;
+  languages["x-default"] = localizedUrl(defaultLocale, path);
   return { languages };
 }
 
