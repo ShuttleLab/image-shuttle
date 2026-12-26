@@ -6,10 +6,10 @@ import type { ToolContentMap } from "./types";
 // shape so translators have a precise template to localize from.
 export const en: ToolContentMap = {
   "compress-jpg": {
-    metaTitle: "Compress JPG Online — Free JPEG Compressor | Image Shuttle",
+    metaTitle: "JPG Image Compressor — Compress JPG Online Free",
     metaDescription:
-      "Compress JPG/JPEG images online for free. Reduce file size by up to 80% with an adjustable quality slider — no upload, 100% private, processed in your browser.",
-    h1: "Compress JPG Images",
+      "Compress a JPG online free with this JPG image compressor. Reduce JPG/JPEG file size by up to 80% with a quality slider — no upload, 100% private, in your browser.",
+    h1: "JPG Image Compressor — Compress JPG Online Free",
     lead: "Shrink JPG/JPEG photos by up to 80% with a quality slider. Free, fast and fully private — everything runs in your browser with no uploads.",
     steps: [
       { title: "Upload your JPG", desc: "Drag and drop your JPG/JPEG files onto the upload area, or click to browse. You can select many files at once." },
@@ -25,10 +25,10 @@ export const en: ToolContentMap = {
     ],
   },
   "compress-png": {
-    metaTitle: "Compress PNG Online — Free PNG Compressor | Image Shuttle",
+    metaTitle: "PNG Compressor — Compress PNG Online Free & Keep Transparency",
     metaDescription:
-      "Compress PNG images online for free. Cut PNG file size by 30–70% while preserving transparency — no upload, 100% private, browser-based WebAssembly compression.",
-    h1: "Compress PNG Images",
+      "Compress PNG images online free with this browser-based PNG compressor. Cut PNG file size by 30–70% while preserving transparency — no upload, 100% private.",
+    h1: "PNG Compressor — Compress PNG Online Free",
     lead: "Reduce PNG file sizes by 30–70% while keeping transparency intact. Free, fast and entirely private — powered by in-browser WebAssembly with no uploads.",
     steps: [
       { title: "Upload your PNG", desc: "Drag and drop your PNG files or click to browse. Batch selection is supported for many files at once." },
@@ -44,10 +44,10 @@ export const en: ToolContentMap = {
     ],
   },
   "convert-to-webp": {
-    metaTitle: "Convert to WebP Online — Free JPG/PNG to WebP | Image Shuttle",
+    metaTitle: "WebP Converter — Convert JPG & PNG to WebP Online Free",
     metaDescription:
-      "Convert JPG and PNG images to WebP online for free. Get 25–35% smaller files with transparency support — no upload, 100% private, in your browser.",
-    h1: "Convert Images to WebP",
+      "Convert to WebP online free with this browser-based WebP converter. Turn JPG or PNG into WebP files 25–35% smaller with transparency support — no upload, 100% private.",
+    h1: "WebP Converter — Convert JPG and PNG to WebP",
     lead: "Convert JPG and PNG to WebP for 25–35% smaller files with full transparency support. Free, private and instant — right in your browser.",
     steps: [
       { title: "Upload images", desc: "Drop your JPG or PNG files onto the upload area, or click to browse. Multiple files are supported." },
@@ -63,10 +63,10 @@ export const en: ToolContentMap = {
     ],
   },
   "convert-to-avif": {
-    metaTitle: "Convert to AVIF Online — Free JPG/PNG to AVIF | Image Shuttle",
+    metaTitle: "AVIF Converter — Convert JPG & PNG to AVIF Online Free",
     metaDescription:
-      "Convert images to AVIF online for free. Get files up to ~50% smaller than JPG at similar quality — no upload, 100% private, browser-based.",
-    h1: "Convert Images to AVIF",
+      "AVIF converter online free: convert JPG or PNG to AVIF and get files up to ~50% smaller at similar quality. No upload, 100% private, runs in your browser.",
+    h1: "AVIF Converter — Convert Images to AVIF Online",
     lead: "Convert JPG and PNG to AVIF for files up to ~50% smaller than JPG at similar quality. Free, private and processed entirely in your browser.",
     steps: [
       { title: "Upload images", desc: "Drag and drop your JPG or PNG files, or click to browse. Multiple files can be converted at once." },
@@ -101,10 +101,10 @@ export const en: ToolContentMap = {
     ],
   },
   "batch-compress": {
-    metaTitle: "Batch Compress Images Online — Free Bulk Compressor | Image Shuttle",
+    metaTitle: "Batch Image Compressor — Batch Compress Images Online Free",
     metaDescription:
-      "Batch compress many images at once for free. Compress or convert dozens of JPG/PNG/WebP/AVIF files in parallel — no upload, 100% private, in your browser.",
-    h1: "Batch Compress Images",
+      "Batch image compressor for bulk compression: compress dozens of JPG, PNG, WebP or AVIF images at once in parallel. Free, private, no upload — runs in your browser.",
+    h1: "Batch Image Compressor — Compress Multiple Images",
     lead: "Compress or convert dozens of images at once with parallel processing. Free, private and fast — everything runs locally in your browser.",
     steps: [
       { title: "Upload many images", desc: "Drag and drop a whole folder of images or select multiple files. JPG, PNG, WebP and AVIF are supported." },

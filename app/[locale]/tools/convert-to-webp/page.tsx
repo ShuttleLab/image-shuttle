@@ -149,10 +149,7 @@ export default async function ConvertToWebpPage({ params }: Props) {
       />
 
       <div className="max-w-4xl mx-auto px-4 py-16">
-        <h1 className="sr-only">
-          Convert Image to WebP Online — Free Browser-Based WebP Converter
-        </h1>
-        <h1 className="text-4xl font-bold mb-4">Convert Images to WebP</h1>
+        <h1 className="text-4xl font-bold mb-4">WebP Converter — Convert JPG and PNG to WebP</h1>
         <p className="text-lg text-muted-foreground mb-8">
           Transform your JPG, PNG, BMP, and GIF images into WebP format for
           25-35% smaller file sizes. Free, instant, and completely private —

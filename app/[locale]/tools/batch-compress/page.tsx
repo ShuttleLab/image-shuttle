@@ -149,11 +149,7 @@ export default async function BatchCompressPage({ params }: Props) {
       />
 
       <div className="max-w-4xl mx-auto px-4 py-16">
-        <h1 className="sr-only">
-          Batch Image Compression — Compress Multiple Images at Once Online
-          for Free
-        </h1>
-        <h1 className="text-4xl font-bold mb-4">Batch Image Compression</h1>
+        <h1 className="text-4xl font-bold mb-4">Batch Image Compressor — Compress Multiple Images</h1>
         <p className="text-lg text-muted-foreground mb-8">
           Compress dozens of images at once with parallel Web Worker processing.
           Supports JPG, PNG, WebP, and more. Free, fast, and entirely private —

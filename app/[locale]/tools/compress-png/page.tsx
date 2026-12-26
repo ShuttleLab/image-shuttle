@@ -149,10 +149,7 @@ export default async function CompressPngPage({ params }: Props) {
       />
 
       <div className="max-w-4xl mx-auto px-4 py-16">
-        <h1 className="sr-only">
-          Compress PNG Online — Free PNG Compressor That Preserves Transparency
-        </h1>
-        <h1 className="text-4xl font-bold mb-4">Compress PNG Images</h1>
+        <h1 className="text-4xl font-bold mb-4">PNG Compressor — Compress PNG Online Free</h1>
         <p className="text-lg text-muted-foreground mb-8">
           Reduce your PNG file sizes by 30-70% while keeping transparency
           intact. Free, fast, and entirely private — everything runs in your

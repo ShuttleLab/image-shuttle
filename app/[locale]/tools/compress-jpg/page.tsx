@@ -141,11 +141,7 @@ export default async function CompressJpgPage({ params }: Props) {
       />
 
       <div className="max-w-4xl mx-auto px-4 py-16">
-        <h1 className="sr-only">
-          Compress JPG Online — Free JPEG Image Compressor with Quality
-          Control
-        </h1>
-        <h1 className="text-4xl font-bold mb-4">Compress JPG Images</h1>
+        <h1 className="text-4xl font-bold mb-4">JPG Image Compressor — Compress JPG Online Free</h1>
         <p className="text-lg text-muted-foreground mb-8">
           Reduce your JPG and JPEG file sizes by up to 80% without noticeable
           quality loss. Free, fast, and entirely private — all processing

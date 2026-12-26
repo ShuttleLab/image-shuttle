@@ -149,11 +149,7 @@ export default async function ConvertToAvifPage({ params }: Props) {
       />
 
       <div className="max-w-4xl mx-auto px-4 py-16">
-        <h1 className="sr-only">
-          Convert Image to AVIF Online — Free Next-Generation Image Format
-          Converter
-        </h1>
-        <h1 className="text-4xl font-bold mb-4">Convert Images to AVIF</h1>
+        <h1 className="text-4xl font-bold mb-4">AVIF Converter — Convert Images to AVIF Online</h1>
         <p className="text-lg text-muted-foreground mb-8">
           Transform your JPG, PNG, and WebP images into AVIF format for up to
           50% smaller file sizes. Free, private, and runs entirely in your
