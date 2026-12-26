@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { EditorShell } from "@/components/editor/editor-shell";
+import { AppGuide } from "@/components/app-guide";
 import { canonicalUrl, hreflangAlternates } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -35,6 +36,7 @@ export default async function EditorPage({ params }: Props) {
         </Link>
       </p>
       <EditorShell />
+      {locale === "en" && <AppGuide slug="editor" />}
     </div>
   );
 }

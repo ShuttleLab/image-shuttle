@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { CollageShell } from "@/components/editor/editor-shell";
+import { AppGuide } from "@/components/app-guide";
 import { canonicalUrl, hreflangAlternates } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -28,6 +29,7 @@ export default async function CollagePage({ params }: Props) {
       <h1 className="text-2xl sm:text-3xl font-bold mb-1">{t("title")}</h1>
       <p className="text-sm text-muted-foreground mb-6">{t("subtitle")}</p>
       <CollageShell />
+      {locale === "en" && <AppGuide slug="collage" />}
     </div>
   );
 }
